@@ -18,9 +18,10 @@ project:
     the convex hull of the twelve vertices (+-1, +-1, 0), (+-1, 0, +-1),
     (0, +-1, +-1) (all 24 edges of Euclidean length sqrt(2)), proves its exact
     H-representation, the difference-body separation implication for disjoint
-    translated interiors, volume(CO) <= 20/3, and the 3D Cohn-Elkies linear
-    programming bound for arbitrary (unrestricted, possibly non-periodic)
-    translative packings via 1D Gaussian-Hermite Fourier eigenfunction
+    translated interiors, volume(CO) <= 20/3, and the Gaussian-Hermite version
+    of the 3D Cohn-Elkies linear programming bound for arbitrary (unrestricted,
+    possibly non-periodic) translative packings of CO via finite sums of
+    products of even 1D Gaussian-Hermite Fourier eigenfunctions
     identities, shifted 1D Poisson summation, and 3D tensor products, and
     verifies the degree-30 witness in pure exact integer arithmetic: 10
     PSD Gram blocks certified via a scaled Cholesky approximation with an exact integer diagonal-dominance check on the symmetric residual (S = 2^40), 54 1D-Kronecker polynomial
@@ -128,15 +129,21 @@ related_formalizations:
       verified Gram-block PSD pivots, tail-SOS identities, and rational bound
       inequalities while relying on a C++17 interval-arithmetic certifier for
       exterior negativity; this Lean 4.36.0 + Mathlib formalization proves the
-      full analytic Cohn-Elkies theorem, CO geometry, and pure-Nat exterior
-      negativity completely inside Lean with zero C++ or floating-point code.
+      Gaussian-Hermite version of the 3D Cohn-Elkies linear programming bound
+      (for finite sums of products of even Gaussian-Hermite functions), the
+      cuboctahedron separation and volume bounds, and pure-Nat exterior
+      negativity for arbitrary translative packings of the regular
+      cuboctahedron completely inside Lean with zero C++ or floating-point
+      code.
   - id: "https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean"
     relationship: "independent"
     note: >-
       Independent formalization of Cohn-Elkies linear programming bounds for
       Euclidean sphere packings; the present repository develops a standalone
-      3D Gaussian-Hermite Fourier and shifted Poisson summation proof for
-      arbitrary translative packings of polytopes in R^3.
+      3D Gaussian-Hermite Fourier and shifted Poisson summation proof (for
+      finite sums of products of even Gaussian-Hermite functions, combined with
+      the cuboctahedron's specific separation and volume bounds) applied to
+      arbitrary translative packings of the regular cuboctahedron in R^3.
 
 automation:
   methods:
